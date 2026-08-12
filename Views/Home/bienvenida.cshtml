@@ -1,0 +1,21 @@
+@model TP_LOGINN.Models.Usuario
+
+<link rel="stylesheet" href="~/css/estilos.css">
+
+<div class="caja">
+
+    <h1> Bienvenido </h1>
+
+    <p><b>Nombre:</b> @Model.Nombre</p>
+
+    <p><b>Apellido:</b> @Model.Apellido</p>
+
+    <p><b>Usuario:</b> @Model.NombreUsuario</p>
+
+    <p><b>Tipo:</b> @Model.TipoUsuario</p>
+
+    <br>
+
+    <a href='@Url.Action("Logout","Home")'>Cerrar Sesión</a>
+
+</div>

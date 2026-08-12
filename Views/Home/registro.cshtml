@@ -1,0 +1,51 @@
+@{
+    ViewData["Title"] = "Registro";
+}
+
+<link rel="stylesheet" href="~/css/estilos.css">
+
+<div class="caja">
+
+    <h1> Registro </h1>
+
+    @if(ViewBag.Mensaje != null)
+    {
+        <p class="error">@ViewBag.Mensaje</p>
+    }
+
+    <form action='@Url.Action("Registro","Home")' method="post" onsubmit="return ValidarRegistro()">
+
+        <p>Nombre</p>
+        <input type="text" name="Nombre" id="nombre">
+
+        <p>Apellido</p>
+        <input type="text" name="Apellido" id="apellido">
+
+        <p>Usuario</p>
+        <input type="text" name="NombreUsuario" id="nombreUsuario">
+
+        <p>Contraseña</p>
+        <input type="password" name="Contrasenia" id="contrasenia">
+
+        <p>Tipo de Usuario</p>
+
+        <select name="TipoUsuario">
+            <option>Alumno</option>
+            <option>Docente</option>
+            <option>Coordinador</option>
+            <option>Padre</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Registrarse">
+
+    </form>
+
+    <br>
+
+    <a href='@Url.Action("Login","Home")'>Volver</a>
+
+</div>
+
+<script src="~/js/validaciones.js"></script>

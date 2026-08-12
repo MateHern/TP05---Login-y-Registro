@@ -1,0 +1,36 @@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<link rel="stylesheet" href="~/css/estilos.css">
+
+<div class="caja">
+
+    <h1> Login </h1>
+
+    @if(ViewBag.Mensaje != null)
+    {
+        <p class="error">@ViewBag.Mensaje</p>
+    }
+
+    <form action='@Url.Action("Login","Home")' method="post" onsubmit="return ValidarLogin()">
+
+        <p>Usuario</p>
+        <input type="text" name="nombreUsuario" id="nombreUsuario">
+
+        <p>Contraseña</p>
+        <input type="password" name="contrasenia" id="contrasenia">
+
+        <br><br>
+
+        <input type="submit" value="Ingresar">
+
+    </form>
+
+    <br>
+
+    <a href='@Url.Action("Registro","Home")'>Registrarse</a>
+
+</div>
+
+<script src="~/js/validaciones.js"></script>
