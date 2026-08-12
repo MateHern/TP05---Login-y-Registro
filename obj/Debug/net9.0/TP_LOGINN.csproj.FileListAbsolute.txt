@@ -140,3 +140,4 @@ Z:\TP_LOGINN\obj\Debug\net9.0\refint\TP_LOGINN.dll
 Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.pdb
 Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.genruntimeconfig.cache
 Z:\TP_LOGINN\obj\Debug\net9.0\ref\TP_LOGINN.dll
+Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.sourcelink.json
