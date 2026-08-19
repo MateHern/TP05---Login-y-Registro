@@ -1,0 +1,37 @@
+@{
+    ViewData["Title"] = "Cambiar contraseña";
+}
+
+<link rel="stylesheet" href="~/css/estilos.css">
+
+<div class="caja">
+
+    <h1> Cambiar contraseña </h1>
+
+    @if(ViewBag.Mensaje != null)
+    {
+        <p class="error">@ViewBag.Mensaje</p>
+    }
+
+    <form action='@Url.Action("CambiarContrasenia","Home")' method="post">
+
+        <p>Contraseña actual</p>
+        <input type="password" name="contraseniaActual" id="contraseniaActual" required>
+
+        <p>Nueva contraseña</p>
+        <input type="password" name="nuevaContrasenia" id="nuevaContrasenia" required>
+
+        <p>Repetir nueva contraseña</p>
+        <input type="password" name="repetirNuevaContrasenia" id="repetirNuevaContrasenia" required>
+
+        <br><br>
+
+        <input type="submit" value="Guardar contraseña">
+
+    </form>
+
+    <br>
+
+    <a href='@Url.Action("Bienvenida","Home")'>Volver</a>
+
+</div>

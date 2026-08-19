@@ -6,6 +6,11 @@
 
     <h1> Bienvenido </h1>
 
+    @if (TempData["MensajeExito"] != null)
+    {
+        <p class="success">@TempData["MensajeExito"]</p>
+    }
+
     <p><b>Nombre:</b> @Model.Nombre</p>
 
     <p><b>Apellido:</b> @Model.Apellido</p>
@@ -15,6 +20,10 @@
     <p><b>Tipo:</b> @Model.TipoUsuario</p>
 
     <br>
+
+    <a href='@Url.Action("CambiarContrasenia","Home")'>Cambiar contraseña</a>
+
+    <br><br>
 
     <a href='@Url.Action("Logout","Home")'>Cerrar Sesión</a>
 

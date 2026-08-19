@@ -68,7 +68,6 @@ Z:\TP_LOGINN\obj\Debug\net9.0\scopedcss\projectbundle\TP_LOGINN.bundle.scp.css
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\0dvok6gxvz-xcaef8bg2i.gz
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\14wwnuts4q-61n19gt1b8.gz
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\3n1brqsmo9-xtxxf3hu2r.gz
-Z:\TP_LOGINN\obj\Debug\net9.0\compressed\asnywrlqm6-5ipweew5fc.gz
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\9vlgjfeicw-bqjiyaj88i.gz
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\got1eds3i6-c2jlpeoesf.gz
 Z:\TP_LOGINN\obj\Debug\net9.0\compressed\a6uur3o7m9-erw9l3u2r3.gz
@@ -141,3 +140,4 @@ Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.pdb
 Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.genruntimeconfig.cache
 Z:\TP_LOGINN\obj\Debug\net9.0\ref\TP_LOGINN.dll
 Z:\TP_LOGINN\obj\Debug\net9.0\TP_LOGINN.sourcelink.json
+Z:\TP_LOGINN\obj\Debug\net9.0\compressed\asnywrlqm6-c7frssct3l.gz

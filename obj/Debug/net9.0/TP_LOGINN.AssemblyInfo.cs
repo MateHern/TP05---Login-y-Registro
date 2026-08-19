@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TP_LOGINN")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5edff82230e5a8a3f2dbe5331dfb49402a3bca5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78a79b3b22c657f753f7584875b928b2610e73c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("TP_LOGINN")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TP_LOGINN")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
